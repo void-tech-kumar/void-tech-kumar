@@ -1,10 +1,10 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Kumar%20Prince&fontSize=36&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=Developer%20%7C%20Full%20Stack%20%7C%20Systems%20Programming&descAlignY=55&descSize=18&color=0:ff0080,25:7928ca,50:2afadf,75:00ff88,100:ffcc00" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Kumar%20Prince&fontSize=36&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=DSA%20Problem%20Solver%20%7C%20C%2B%2B%20%7C%20Systems%20Programming&descAlignY=55&descSize=18&color=0:ff0080,25:7928ca,50:2afadf,75:00ff88,100:ffcc00" width="100%"/>
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6AD3F7&center=true&vCenter=true&multiline=true&width=850&height=100&lines=Hi+%F0%9F%91%8B%2C+I'm+Kumar+Prince!;Full+Stack+%7C+Systems+Programming+%7C+Software+Engineering;I+turn+ideas+into+real+working+systems+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6AD3F7&center=true&vCenter=true&multiline=true&width=850&height=100&lines=Hi+%F0%9F%91%8B%2C+I'm+Kumar+Prince!;DSA+Problem+Solver+%7C+C%2B%2B+%7C+Algorithms;Solving+problems+one+algorithm+at+a+time+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 </div>
 
@@ -31,9 +31,9 @@
 
 <td width="65%" valign="middle">
 
-### 🚀 Building Software from Web to Kernel
+### 🚀 Solving Problems with Data Structures & Algorithms
 
-- 💻 Building full-stack applications with React, TypeScript, Node.js and Express
+- 💻 Practising data structures and algorithms using **C++**
 - ⚙️ Exploring operating systems through a C and Assembly mini-kernel
 - 🗄️ Working with PostgreSQL, Neon and Prisma
 - 🛠️ Practising Git, build tooling and software engineering through projects
@@ -70,8 +70,8 @@
 
 ### 💫 About Me
 
-* 🔭 Working on web applications and systems programming projects
-* 🌐 Building academic task management features with React and Express
+* 🔭 Focused on **DSA problem solving**, C++ and logical thinking
+* 🌐 Exploring efficient algorithms, data structures and complexity analysis
 * ⚙️ Exploring bootloaders, kernel development and process scheduling
 * 🗄️ Using PostgreSQL and Prisma for data-backed applications
 * 🧩 Practising Git, HTML and software engineering fundamentals
@@ -97,9 +97,9 @@
 
 <div align="center">
 
-| 🌐 Full-Stack Development | ⚙️ Systems Programming | 🗄️ Databases | 🛠️ Software Engineering |
+| 🧠 DSA Problem Solving | ⚙️ Systems Programming | 🗄️ Databases | 🛠️ Software Engineering |
 |:---:|:---:|:---:|:---:|
-| React, TypeScript & Express | C, Assembly & x86 kernels | PostgreSQL & Prisma | Git, build tools & REST APIs |
+| C++ · Data structures · Algorithms | Assembly & x86 kernels | PostgreSQL & Prisma | Git, build tools & REST APIs |
 
 </div>
 
@@ -109,7 +109,7 @@
 <div align="center">
 
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" height="40"/>
-<img alt="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" height="40"/>
+<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="40"/>
 <img alt="Assembly" src="https://img.shields.io/badge/Assembly-525252?style=for-the-badge&logoColor=white" height="40"/>
 <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="40"/>
 
@@ -156,6 +156,9 @@
 ### 🧩 Development Concepts
 <div align="center">
 
+<img alt="Data Structures" src="https://img.shields.io/badge/Data%20Structures-7928CA?style=for-the-badge" height="40"/>
+<img alt="Algorithms" src="https://img.shields.io/badge/Algorithms-1565C0?style=for-the-badge" height="40"/>
+<img alt="Problem Solving" src="https://img.shields.io/badge/Problem%20Solving-00897B?style=for-the-badge" height="40"/>
 <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logoColor=white" height="40"/>
 <img alt="Role-Based Access Control" src="https://img.shields.io/badge/Role--Based%20Access%20Control-455A64?style=for-the-badge&logoColor=white" height="40"/>
 <img alt="JWT" src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" height="40"/>
@@ -212,7 +215,8 @@
 ## 🌱 Areas I'm Exploring
 
 ```
-📌 Full-Stack Development
+📌 Data Structures & Algorithms
+📌 C++ Problem Solving
 📌 Operating Systems & Kernel Programming
 📌 Database-backed Applications
 📌 Git & Software Engineering
